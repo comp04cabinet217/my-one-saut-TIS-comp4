@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Світ ШІ - Головна</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; margin: 0; background: #0f172a; color: #f8fafc; }
+        header { background: linear-gradient(135deg, #1e293b, #0ea5e9); padding: 3rem 1rem; text-align: center; border-bottom: 4px solid #38bdf8; }
+        nav { display: flex; justify-content: center; background: #1e293b; padding: 15px; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.5); }
+        nav a { color: #38bdf8; text-decoration: none; margin: 0 20px; font-weight: bold; transition: 0.3s; }
+        nav a:hover { color: #f8fafc; text-shadow: 0 0 8px #38bdf8; }
+        
+        .container { max-width: 900px; margin: 30px auto; padding: 30px; background: #1e293b; border-radius: 15px; }
+        h1, h2, h3 { color: #38bdf8; }
+        
+        /* Картка відео-посилання (якщо плеєр видасть помилку) */
+        .video-card {
+            background: #334155;
+            border: 2px solid #38bdf8;
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            text-decoration: none;
+            transition: 0.3s;
+            margin: 20px 0;
+        }
+        .video-card:hover { background: #1e293b; transform: translateY(-3px); box-shadow: 0 5px 15px rgba(56, 189, 248, 0.3); }
+        .play-icon { font-size: 40px; }
+        
+        /* Плеєр */
+        .video-wrapper { 
+            position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; 
+            border-radius: 12px; background: #000; margin-top: 20px;
+        }
+        .video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+
+        .main-img { width: 100%; height: auto; border-radius: 12px; margin: 20px 0; }
+        footer { text-align: center; padding: 40px; color: #64748b; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Що таке Штучний Інтелект?</h1>
+    <p>Досліджуємо "Надлюдський розум" разом з BBC News Україна</p>
+</header>
+
+<nav>
+    <a href="index.html">Головна</a>
+    <a href="types.html">Види ШІ</a>
+    <a href="ethics.html">Етика</a>
+</nav>
+
+<div class="container">
+    <h2>Як працює ШІ і до чого все йде?</h2>
+    <p>Штучний інтелект — це не просто програма, це технологія, що імітує людські нейрони. Нижче представлено детальне пояснення від експертів.</p>
+
+    <a href="https://www.youtube.com/watch?v=sUG-L87RxZs&t=90s" target="_blank" class="video-card">
+        <div class="play-icon">▶️</div>
+        <div>
+            <h4 style="margin: 0; color: #f8fafc;">Дивитися відео: Надлюдський ШІ (BBC News)</h4>
+            <p style="margin: 5px 0 0 0; color: #94a3b8; font-size: 0.85rem;">Відкрити оригінал на YouTube (початок з 90-ї сек)</p>
+        </div>
+    </a>
+
+    <div class="video-wrapper">
+        <iframe 
+            src="https://www.youtube-nocookie.com/embed/sUG-L87RxZs?start=90&rel=0" 
+            title="BBC News AI Video"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <p style="margin-top: 20px;">У цьому відео BBC News Україна розбирає, чому ШІ став таким потужним саме зараз і чи варто нам його боятися.</p>
+
+    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1000&auto=format&fit=crop" class="main-img" alt="ШІ">
+</div>
+
+<footer>
+    <p>&copy; 2026 Освітній проект про ШІ</p>
+</footer>
+
+</body>
+</html>
